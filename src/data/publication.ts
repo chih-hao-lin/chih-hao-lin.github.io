@@ -26,7 +26,7 @@ export const publicationData: Publication[] = [
     selected: true,
     authors: "<strong>Chih-Hao Lin</strong>, <a href='https://www.jh5442.com/'>Jin Huang</a>, <a href='https://resume.haoxiang.org/'>Haoxiang Li</a>, <a href='https://shenlong.web.illinois.edu/'>Shenlong Wang</a>",
     projectUrl: "https://chih-hao-lin.github.io/revelio-page/",
-    paperUrl: "#", // TODO: replace with arXiv link
+    paperUrl: "https://arxiv.org/abs/2612.11698",
     codeUrl: "https://github.com/chih-hao-lin/revelio",
     demoUrl: "https://huggingface.co/spaces/chih-hao-lin/revelio",
     previewVideoUrl: "/images/2027/revelio/revelio_teaser_576x384_web.mp4",
